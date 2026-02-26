@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 // Basic SVG WhatsApp Icon since we didn't install react-icons
 const WhatsAppIcon = () => (
     <svg
-        xmlns="http://www.w3.org/可持续0/svg"
+        xmlns="http://www.w3.org/2000/svg"
         width="24" height="24"
         viewBox="0 0 24 24"
         fill="currentColor"
@@ -41,8 +41,8 @@ const WhatsAppCTA = () => {
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: scrolled ? 1 : 0, y: scrolled ? 0 : 10 }}
                 className={`flex items-center justify-center w-12 h-12 rounded-full shadow-lg transition-all duration-500 group border ${scrolled
-                        ? 'bg-muted-black border-white/10 text-white hover:bg-black'
-                        : 'bg-white/10 backdrop-blur-md border-white/20 text-white hover:bg-white/20'
+                    ? 'bg-muted-black border-white/10 text-white hover:bg-black'
+                    : 'bg-white/10 backdrop-blur-md border-white/20 text-white hover:bg-white/20'
                     }`}
                 aria-label="Back to home"
             >

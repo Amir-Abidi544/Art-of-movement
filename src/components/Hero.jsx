@@ -61,11 +61,8 @@ const Hero = () => {
                             {link.name}
                         </a>
                     ))}
-                    <span className="text-white/30">|</span>
                 </div>
-                <a href="#classes" className="hidden md:block md:ml-6 text-sm font-medium text-white hover:text-white/80 transition-colors cursor-pointer">
-                    Meditation
-                </a>
+
 
                 {/* Hamburger Toggle (Phone version) */}
                 <button
@@ -124,13 +121,19 @@ const Hero = () => {
                 )}
             </AnimatePresence>
 
-            {/* Top Left Brand Name (Desktop Only) */}
+            {/* Top Left Brand Name (Desktop Only) - Persistent on Scroll */}
             <button
                 onClick={scrollToTop}
-                className="absolute top-8 left-8 z-20 hidden md:flex items-center space-x-3 focus:outline-none group"
+                className={`fixed top-8 left-8 z-50 hidden md:flex items-center space-x-3 focus:outline-none group transition-colors duration-500 ${scrolled ? 'text-muted-black' : 'text-white'
+                    }`}
             >
-                <img src="/meditation-icon.svg" className="w-8 h-8 invert opacity-90 transition-transform group-hover:scale-110" alt="Logo" />
-                <span className="text-white font-semibold text-xl tracking-wide">Art of Movement.</span>
+                <img
+                    src="/meditation-icon.svg"
+                    className={`w-8 h-8 transition-all duration-500 group-hover:scale-110 ${scrolled ? 'opacity-100' : 'invert opacity-90'
+                        }`}
+                    alt="Logo"
+                />
+                <span className="font-semibold text-xl tracking-wide">Art of Movement.</span>
             </button>
 
             {/* Floating Badges */}
