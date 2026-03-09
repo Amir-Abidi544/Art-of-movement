@@ -7,24 +7,33 @@ export default {
   theme: {
     extend: {
       colors: {
-        sand: '#EAE1D3',
-        olive: '#8A9A5B',
-        'soft-beige': '#F3EFE9',
-        'off-white': '#FAFAFA',
-        'muted-black': '#1C1C1C',
-        'warm-glow': '#D29C64', // extracted inspiration warm color
+        sand: '#F5EDE3',
+        olive: '#6B9E78',
+        'olive-light': '#8BC49A',
+        'soft-beige': '#FAF7F2',
+        'off-white': '#FFFFFF',
+        'muted-black': '#1A1A1A',
+        'warm-glow': '#E8B87D',
+        'soft-sage': '#EDF4ED',
+        'cream': '#FFF9F0',
       },
       fontFamily: {
         sans: ['Outfit', 'sans-serif'],
+        serif: ['Playfair Display', 'serif'],
       },
       animation: {
         'float': 'float 6s ease-in-out infinite',
         'float-delayed': 'float 6s ease-in-out 3s infinite',
+        'shimmer': 'shimmer 3s ease-in-out infinite',
       },
       keyframes: {
         float: {
           '0%, 100%': { transform: 'translateY(0)' },
           '50%': { transform: 'translateY(-10px)' },
+        },
+        shimmer: {
+          '0%, 100%': { opacity: '0.6' },
+          '50%': { opacity: '1' },
         }
       }
     },

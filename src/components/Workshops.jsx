@@ -27,20 +27,21 @@ const workshops = [
 
 const Workshops = () => {
     return (
-        <section id="workshops" className="py-24 bg-soft-beige">
-            <div className="max-w-7xl mx-auto px-6 lg:px-12">
-                <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+        <section id="workshops" className="py-28 bg-soft-beige">
+            <div className="max-w-7xl mx-auto px-6 lg:px-16">
+                <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-20 gap-6">
                     <div>
-                        <h2 className="text-sm uppercase tracking-[0.3em] text-olive font-medium mb-4">Deep Dives</h2>
-                        <h3 className="text-3xl md:text-5xl font-light text-muted-black">Themed Workshops</h3>
+                        <div className="w-10 h-1 bg-olive rounded-full mb-8"></div>
+                        <h2 className="text-[11px] uppercase tracking-[0.4em] text-olive font-semibold mb-5">Deep Dives</h2>
+                        <h3 className="text-3xl md:text-5xl font-serif text-muted-black">Themed Workshops</h3>
                     </div>
                     <a
                         href="https://wa.me/35677418079"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-sm uppercase tracking-widest font-medium border-b border-muted-black pb-1 hover:text-olive hover:border-olive transition-colors"
+                        className="text-[11px] uppercase tracking-[0.2em] font-semibold text-muted-black/60 border-b border-muted-black/20 pb-1 hover:text-olive hover:border-olive transition-all duration-500"
                     >
-                        Inquire about schedule
+                        Inquire about schedule →
                     </a>
                 </div>
 
@@ -51,39 +52,41 @@ const Workshops = () => {
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true, margin: "-50px" }}
-                            transition={{ duration: 0.8, delay: index * 0.2 }}
-                            className="bg-sand/30 overflow-hidden rounded-2xl border border-sand hover:bg-white hover:shadow-xl hover:-translate-y-2 transition-all duration-500 group flex flex-col"
+                            transition={{ duration: 0.8, delay: index * 0.15 }}
+                            className="bg-white overflow-hidden rounded-2xl border border-black/5 hover:shadow-[0_12px_40px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-700 group flex flex-col"
                         >
-                            <div className="aspect-[16/9] overflow-hidden">
+                            <div className="aspect-[16/10] overflow-hidden">
                                 <img
                                     src={workshop.image}
                                     alt={workshop.title}
                                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                                 />
                             </div>
-                            <div className="p-10 flex flex-col flex-grow">
-                                <div className="text-xs uppercase tracking-widest text-olive font-medium mb-4">{workshop.date}</div>
-                                <h4 className="text-2xl font-light mb-6 text-muted-black">{workshop.title}</h4>
-                                <p className="text-muted-black/70 font-light leading-relaxed mb-8 flex-grow">
+                            <div className="p-8 md:p-10 flex flex-col flex-grow">
+                                <div className="inline-flex items-center px-3 py-1 rounded-full bg-olive/10 text-olive text-[10px] uppercase tracking-[0.2em] font-semibold mb-5 w-fit">{workshop.date}</div>
+                                <h4 className="text-xl font-serif mb-4 text-muted-black">{workshop.title}</h4>
+                                <p className="text-muted-black/50 font-light leading-relaxed mb-8 flex-grow text-sm">
                                     {workshop.description}
                                 </p>
-                                <div className="w-full h-px bg-muted-black/10 mt-auto group-hover:bg-olive/40 transition-colors"></div>
+                                <div className="w-full h-px bg-gradient-to-r from-olive/20 via-olive/10 to-transparent mt-auto"></div>
                             </div>
                         </motion.div>
                     ))}
                 </div>
             </div>
 
-            {/* Final CTA Strip */}
+            {/* Final CTA */}
             <div className="max-w-4xl mx-auto text-center mt-32 px-6">
-                <h2 className="text-4xl md:text-5xl font-light text-muted-black mb-10 italic">Ready to move, breathe, and grow?</h2>
+                <h2 className="text-4xl md:text-5xl font-serif text-muted-black mb-4 italic">Ready to move, breathe, and grow?</h2>
+                <p className="text-muted-black/40 font-light mb-10">Start your journey today with a personalized session.</p>
                 <a
                     href="https://wa.me/35677418079"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-block bg-muted-black text-off-white px-10 py-5 rounded-full text-sm uppercase tracking-widest font-medium hover:bg-olive transition-colors duration-300"
+                    className="inline-flex items-center bg-olive hover:bg-olive-light text-white px-10 py-5 rounded-full text-xs uppercase tracking-[0.2em] font-semibold transition-all duration-500 shadow-[0_4px_20px_rgba(107,158,120,0.3)] hover:shadow-[0_8px_30px_rgba(107,158,120,0.4)] hover:-translate-y-0.5"
                 >
                     Contact me on WhatsApp
+                    <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
                 </a>
             </div>
         </section>
