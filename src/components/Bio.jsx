@@ -18,7 +18,8 @@ const Bio = () => {
                 >
                     <div className="w-10 h-1 bg-olive rounded-full mb-8 mx-auto md:mx-0"></div>
                     <h2 className="text-[11px] uppercase tracking-[0.4em] text-olive font-semibold mb-5">Background</h2>
-                    <h3 className="text-4xl md:text-5xl lg:text-6xl font-serif text-muted-black leading-tight italic">
+                    <h3 className="text-4xl md:text-5xl lg:text-6xl font-serif text-muted-black leading-tight">
+
                         My Journey
                     </h3>
                 </motion.div>

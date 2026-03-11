@@ -12,8 +12,8 @@ import img8 from '../assets/offerings/8.jpg';
 const offerings = [
     { title: "Hatha Yoga", image: img2, description: "A gentle introduction to basic postures. Focus on alignment, breathing, and finding stillness." },
     { title: "Vinyasa Flow", image: img5, description: "A dynamic flow linking breath with movement. Build heat, endurance, and grace." },
-    { title: "Power Yoga", image: img7, description: "An intensive practice to cultivate core strength, stamina, and focus with demanding sequences." },
-    { title: "Meditation", image: img4, description: "Cultivate inner peace and mental clarity through guided mindfulness and silent presence." },
+    { title: "Power Yoga", image: img7, description: "An intense practice inspired from ashtanga yoga." },
+    { title: "Meditation", image: img4, description: "Cultivate inner peace and mental clarity through guided pranayama practices and silent presence." },
     { title: "Private Sessions", image: img1, description: "Personalized guidance tailored to your specific goals, physical needs, and practice level." },
     { title: "Workshops", image: img3, description: "In-depth explorations of specific themes, anatomy, and advanced transitions in a group setting." },
     { title: "Breathwork", image: img6, description: "Master the art of Pranayama to regulate your nervous system and expand your vital energy." },

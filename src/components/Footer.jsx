@@ -21,7 +21,7 @@ const Footer = () => {
                         <div className="flex flex-col space-y-3 text-sm font-light text-muted-black/50">
                             <a href="#bio" className="hover:text-olive transition-colors">Background</a>
                             <a href="#about" className="hover:text-olive transition-colors">Philosophy</a>
-                            <a href="#classes" className="hover:text-olive transition-colors">Flows</a>
+                            <a href="#classes" className="hover:text-olive transition-colors">Classes</a>
                             <a href="#sessions" className="hover:text-olive transition-colors">Retreats</a>
                             <a href="#workshops" className="hover:text-olive transition-colors">Schedule</a>
                         </div>

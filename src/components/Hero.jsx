@@ -14,7 +14,7 @@ const Hero = () => {
     const navLinks = [
         { name: "Background", href: "#bio" },
         { name: "Philosophy", href: "#about" },
-        { name: "Flows", href: "#classes" },
+        { name: "Classes", href: "#classes" },
         { name: "Retreats", href: "#sessions" },
         { name: "Schedule", href: "#workshops" },
     ];

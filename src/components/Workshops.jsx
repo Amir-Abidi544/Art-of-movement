@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import workshop1 from '../assets/workshops/1.jpg';
-import workshop2 from '../assets/workshops/2.jpg';
+import workshop1 from '../assets/workshops/66.jpg';
+import workshop2 from '../assets/workshops/77.jpg';
 import workshop3 from '../assets/workshops/3.jpg';
 
 const workshops = [
@@ -9,7 +9,7 @@ const workshops = [
         title: "Inversion Workshop",
         date: "Coming Soon",
         image: workshop1,
-        description: "Conquer your fears and build the foundations for safe, controlled inversions. Open to intermediate practitioners."
+        description: "Conquer your fears and build the foundations for safe, controlled inversions. Shift your perspective as the body turns upside down, bringing clarity, trust, balance, and renewed energy."
     },
     {
         title: "Core & Strength",
