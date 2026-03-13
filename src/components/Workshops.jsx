@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import workshop1 from '../assets/workshops/66.jpg';
-import workshop2 from '../assets/workshops/77.jpg';
+import workshop1 from '../assets/workshops/77.jpg';
+import workshop2 from '../assets/workshops/C.png';
 import workshop3 from '../assets/workshops/3.jpg';
 
 const workshops = [

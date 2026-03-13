@@ -5,9 +5,9 @@ import img2 from '../assets/offerings/2.jpg';
 import img3 from '../assets/offerings/3.jpg';
 import img4 from '../assets/offerings/4.jpg';
 import img5 from '../assets/offerings/5.jpg';
-import img6 from '../assets/offerings/6.jpg';
+import img6 from '../assets/offerings/8.jpg';
 import img7 from '../assets/offerings/7.jpg';
-import img8 from '../assets/offerings/8.jpg';
+import img8 from '../assets/offerings/14.jpg';
 
 const offerings = [
     { title: "Hatha Yoga", image: img2, description: "A gentle introduction to basic postures. Focus on alignment, breathing, and finding stillness." },
