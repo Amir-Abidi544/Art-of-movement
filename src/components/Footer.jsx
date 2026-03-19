@@ -31,10 +31,10 @@ const Footer = () => {
                     <div>
                         <h5 className="text-[11px] uppercase tracking-[0.3em] font-semibold text-muted-black/60 mb-6">Connect</h5>
                         <div className="flex flex-col space-y-3 text-sm font-light text-muted-black/50">
-                            <a href="https://instagram.com/artofmovementmalta" target="_blank" rel="noopener noreferrer" className="hover:text-olive transition-colors">
+                            <a href="https://instagram.com/art_of_movement_body_flow" target="_blank" rel="noopener noreferrer" className="hover:text-olive transition-colors">
                                 Instagram
                             </a>
-                            <a href="#" target="_blank" rel="noopener noreferrer" className="hover:text-olive transition-colors">
+                            <a href="https://www.facebook.com/profile.php?id=100083931552309" target="_blank" rel="noopener noreferrer" className="hover:text-olive transition-colors">
                                 Facebook
                             </a>
                             <a href="https://wa.me/35677418079" target="_blank" rel="noopener noreferrer" className="hover:text-olive transition-colors">
