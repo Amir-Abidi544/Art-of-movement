@@ -8,17 +8,17 @@ const Bio = () => {
             <div className="absolute top-0 right-0 w-1/3 h-full bg-olive/5 blur-3xl rounded-full transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
             <div className="absolute bottom-0 left-0 w-1/4 h-1/2 bg-olive/5 blur-3xl rounded-full transform -translate-x-1/2 translate-y-1/2 pointer-events-none"></div>
 
-            <div className="max-w-6xl mx-auto px-6 lg:px-16 relative z-10 flex flex-col md:flex-row gap-16 md:gap-24 items-start">
+            <div className="max-w-6xl mx-auto px-6 lg:px-16 relative z-10 flex flex-col md:flex-row gap-16 md:gap-24 items-center md:items-start">
                 
                 {/* Left Column: Heading & Animated Circle */}
-                <div className="md:w-5/12 flex flex-col items-center md:items-start space-y-12">
+                <div className="w-full md:w-5/12 flex flex-col items-center md:items-start space-y-12">
                     {/* Background & Journey Label */}
                     <motion.div
                         initial={{ opacity: 0, x: -20 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.8 }}
-                        className="text-center md:text-left"
+                        className="text-center md:text-left w-full md:w-auto"
                     >
                         <div className="w-10 h-1 bg-olive rounded-full mb-6 mx-auto md:mx-0"></div>
                         <h2 className="text-[11px] uppercase tracking-[0.4em] text-olive font-semibold mb-5">Background</h2>
@@ -69,7 +69,7 @@ const Bio = () => {
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true, margin: "-100px" }}
                     transition={{ duration: 0.8, delay: 0.4 }}
-                    className="md:w-7/12 flex flex-col justify-center space-y-8 pt-4 md:pt-28"
+                    className="md:w-7/12 flex flex-col justify-center space-y-8 pt-4 md:pt-28 text-center md:text-left"
                 >
                     <p className="text-lg md:text-xl font-light leading-relaxed text-muted-black/80">
                         With a background in ballet and contemporary dance, I have always been deeply passionate about conscious body movement. My journey into yoga began in 2015, expanding my understanding of movement beyond performance into presence and awareness.
